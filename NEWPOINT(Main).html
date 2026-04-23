@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NEWPOINT Schawarma & Pizzeria Rorschach – Streetfood-Fusion aus Orient & Italien. Online bestellen, Instagram, Lieferung & Abholung."
+    />
+    <meta name="theme-color" content="#1a0f0a" />
+    <meta name="keywords" content="Schawarma, Döner, Pizza, Rorschach, Streetfood, Takeaway, NEWPOINT" />
+    <title>NEWPOINT Schawarma Pizzeria Rorschach | Streetfood & Pizza</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Skip-Link für Tastatur & Screenreader -->
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+    <!-- Navigation: sticky, Hamburger auf Mobile -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="logo" href="#hero" aria-label="NEWPOINT Startseite">
+          <span class="logo-mark">NP</span>
+          <span class="logo-text">NEWPOINT</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Menü öffnen"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="Hauptnavigation">
+          <ul class="nav-list">
+            <li><a href="#ueber-uns">Über uns</a></li>
+            <li><a href="#menu">Menü</a></li>
+            <li><a href="#shop">Bestellen</a></li>
+            <li><a href="#instagram">Instagram</a></li>
+            <li><a href="#features">Highlights</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+          <div class="nav-actions">
+            <button type="button" class="btn btn-ghost" id="themeToggle" aria-label="Darstellung wechseln">
+              <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+              <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+            </button>
+            <button type="button" class="btn btn-cart" id="openCart" aria-label="Warenkorb öffnen">
+              Warenkorb <span class="cart-badge" id="cartBadge">0</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- 1. Hero: Bild/Video-Loop, CTA, Social Proof -->
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <video
+            class="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            poster="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1920&q=80"
+          >
+            <source
+              src="https://cdn.coverr.co/videos/coverr-preparing-a-pizza-4586/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+          <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+          <p class="hero-eyebrow reveal">Streetfood × Pizza · Rorschach</p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="title-line reveal" data-delay="0">NEWPOINT</span>
+            <span class="title-line title-accent reveal" data-delay="1">SCHAWARMA</span>
+            <span class="title-line reveal" data-delay="2">PIZZERIA RORSCHACH</span>
+          </h1>
+          <p class="hero-lead reveal" data-delay="3">
+            Fusion aus Orient &amp; Italien – frisch, urban, direkt zu dir.
+          </p>
+          <div class="hero-cta reveal" data-delay="4">
+            <a class="btn btn-primary btn-lg" href="#shop">Jetzt bestellen</a>
+            <a class="btn btn-outline btn-lg" href="#menu">Menü ansehen</a>
+          </div>
+          <div class="hero-proof reveal" data-delay="5">
+            <div class="proof-item">
+              <span class="proof-label">Instagram</span>
+              <strong id="igFollowers">2.4k</strong>
+              <span class="proof-sub">Follower</span>
+            </div>
+            <div class="proof-divider"></div>
+            <div class="proof-item" role="img" aria-label="4.8 von 5 Sternen">
+              <span class="proof-label">Google</span>
+              <div class="stars" aria-hidden="true">★★★★★</div>
+              <strong>4.8</strong>
+              <span class="proof-sub">Bewertung</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Über uns -->
+      <section class="section about" id="ueber-uns">
+        <div class="container">
+          <header class="section-head">
+            <span class="section-tag">Unsere Story</span>
+            <h2>Über uns</h2>
+            <p class="section-lead">
+              Wo Orient auf Italien trifft – und jeder Bissen ein neues Bild zeichnet.
+            </p>
+          </header>
+          <div class="about-grid">
+            <div class="about-text reveal">
+              <p>
+                Bei <strong>NEWPOINT</strong> verbinden wir authentisches <strong>Schawarma</strong> und
+                knusprigen <strong>Döner</strong> mit handgemachter <strong>Pizza</strong> aus dem Steinofen.
+                Unsere Rezepte sind eine Hommage an Strassenküche und italienische Handwerkskunst.
+              </p>
+              <p>
+                <strong>Rorschach</strong> steht für uns als Metapher: wie der berühmte Test offenbart jede
+                Kombination neue Geschmacksbilder – symmetrisch im Auftritt, einzigartig im Erlebnis.
+              </p>
+            </div>
+            <div class="about-card reveal">
+              <h3>Öffnungszeiten</h3>
+              <ul class="hours-list" id="openingHours">
+                <!-- Wird per JS mit «heute» hervorgehoben -->
+              </ul>
+            </div>
+            <div class="about-card reveal">
+              <h3>Standort</h3>
+              <p>
+                <strong>NEWPOINT Schawarma Pizzeria</strong><br />
+                Musterstrasse 12<br />
+                9400 Rorschach SG<br />
+                Schweiz
+              </p>
+              <p class="muted">Parkplätze in der Nähe · 5 Min. vom Bahnhof</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Menü / Produkte -->
+      <section class="section menu-section" id="menu">
+        <div class="container">
+          <header class="section-head">
+            <span class="section-tag">Menü</span>
+            <h2>Produkte</h2>
+            <p class="section-lead">Filtere nach Kategorie – alle Preise in CHF.</p>
+          </header>
+          <div class="filter-bar" role="tablist" aria-label="Menü-Kategorien">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              Alle
+            </button>
+            <button type="button" class="filter-btn" data-filter="spezial" role="tab" aria-selected="false">
+              Spezialmenüs
+            </button>
+            <button type="button" class="filter-btn" data-filter="kinder" role="tab" aria-selected="false">
+              Kindermenüs
+            </button>
+            <button type="button" class="filter-btn" data-filter="doener_schawarma" role="tab" aria-selected="false">
+              Döner &amp; Schawarma
+            </button>
+            <button type="button" class="filter-btn" data-filter="pizza" role="tab" aria-selected="false">
+              Pizza &amp; Calzone
+            </button>
+            <button type="button" class="filter-btn" data-filter="pide" role="tab" aria-selected="false">
+              Pide
+            </button>
+            <button type="button" class="filter-btn" data-filter="sandwich" role="tab" aria-selected="false">
+              Sandwiches
+            </button>
+            <button type="button" class="filter-btn" data-filter="teller" role="tab" aria-selected="false">
+              Tellergerichte
+            </button>
+            <button type="button" class="filter-btn" data-filter="boxen" role="tab" aria-selected="false">
+              Boxen
+            </button>
+            <button type="button" class="filter-btn" data-filter="ueberbacken" role="tab" aria-selected="false">
+              Überbacken
+            </button>
+            <button type="button" class="filter-btn" data-filter="salate" role="tab" aria-selected="false">
+              Salate
+            </button>
+            <button type="button" class="filter-btn" data-filter="snacks" role="tab" aria-selected="false">
+              Snacks
+            </button>
+            <button type="button" class="filter-btn" data-filter="beilagen" role="tab" aria-selected="false">
+              Beilagen
+            </button>
+            <button type="button" class="filter-btn" data-filter="saucen" role="tab" aria-selected="false">
+              Saucen &amp; Dips
+            </button>
+            <button type="button" class="filter-btn" data-filter="desserts" role="tab" aria-selected="false">
+              Desserts
+            </button>
+            <button type="button" class="filter-btn" data-filter="getraenke" role="tab" aria-selected="false">
+              Getränke
+            </button>
+            <button type="button" class="filter-btn" data-filter="alkohol" role="tab" aria-selected="false">
+              Alkohol
+            </button>
+          </div>
+          <div class="product-grid" id="productGrid">
+            <!-- Produkte werden per JavaScript gerendert -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Shop / Bestellbereich -->
+      <section class="section shop-section" id="shop">
+        <div class="container">
+          <header class="section-head">
+            <span class="section-tag">Shop</span>
+            <h2>Online bestellen</h2>
+            <p class="section-lead">
+              Wähle oben Produkte – der Warenkorb öffnet sich rechts. Lieferung oder Abholung.
+            </p>
+          </header>
+          <div class="shop-hint">
+            <button type="button" class="btn btn-primary" id="openCartFromShop">Warenkorb öffnen</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Warenkorb Sidebar -->
+      <aside
+        class="cart-drawer"
+        id="cartDrawer"
+        aria-hidden="true"
+        aria-labelledby="cartTitle"
+      >
+        <div class="cart-drawer-backdrop" id="cartBackdrop" tabindex="-1"></div>
+        <div class="cart-panel" role="dialog">
+          <div class="cart-header">
+            <h2 id="cartTitle">Warenkorb</h2>
+            <button type="button" class="icon-btn" id="closeCart" aria-label="Schliessen">×</button>
+          </div>
+          <div class="cart-body" id="cartLines">
+            <p class="cart-empty" id="cartEmpty">Noch keine Artikel – schau ins Menü!</p>
+          </div>
+          <div class="cart-summary" id="cartSummary" hidden>
+            <div class="summary-row">
+              <span>Zwischensumme</span>
+              <span id="sumSub">0.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Liefergebühr</span>
+              <span id="sumDelivery">0.00</span>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Gesamt</span>
+              <span id="sumTotal">0.00</span>
+            </div>
+            <p class="summary-note" id="deliveryNote"></p>
+          </div>
+          <form class="checkout-form" id="checkoutForm" novalidate>
+            <h3>Deine Daten</h3>
+            <label>
+              Name *
+              <input type="text" name="customerName" id="customerName" required autocomplete="name" />
+              <span class="field-error" id="errName"></span>
+            </label>
+            <label>
+              Telefon *
+              <input type="tel" name="customerPhone" id="customerPhone" required autocomplete="tel" />
+              <span class="field-error" id="errPhone"></span>
+            </label>
+            <label>
+              Adresse (bei Lieferung)
+              <input type="text" name="customerAddress" id="customerAddress" autocomplete="street-address" />
+              <span class="field-error" id="errAddress"></span>
+            </label>
+            <fieldset class="radio-group">
+              <legend>Art *</legend>
+              <label class="radio-label">
+                <input type="radio" name="orderType" value="delivery" checked />
+                Lieferung
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="orderType" value="pickup" />
+                Abholung
+              </label>
+            </fieldset>
+            <label class="checkbox-label">
+              <input type="checkbox" name="agb" id="agb" required />
+              Ich akzeptiere die Bestellbedingungen &amp; Datenschutzhinweise. *
+            </label>
+            <span class="field-error" id="errAgb"></span>
+            <button type="submit" class="btn btn-primary btn-block" id="submitOrder">
+              <span class="btn-label">Bestellung senden</span>
+              <span class="btn-loading" hidden>Wird gesendet…</span>
+            </button>
+          </form>
+        </div>
+      </aside>
+
+      <!-- Bestätigungs-Modal -->
+      <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-hidden="true" hidden>
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-box">
+          <h2>Bestellung erhalten</h2>
+          <p>Deine Bestellnummer:</p>
+          <p class="order-number" id="orderNumberDisplay">—</p>
+          <p class="muted" id="orderModalText">
+            Wir bereiten alles vor. Bei Fragen erreichst du uns telefonisch.
+          </p>
+          <button type="button" class="btn btn-primary" data-close-modal>Schliessen</button>
+        </div>
+      </div>
+
+      <!-- 5. Instagram -->
+      <section class="section instagram-section" id="instagram">
+        <div class="container">
+          <header class="section-head">
+            <span class="section-tag">Social</span>
+            <h2>Auf Instagram</h2>
+            <p class="section-lead">Frische Bilder aus der Küche – täglich neue Story-Highlights.</p>
+          </header>
+          <p class="ig-note muted">
+            <!-- Echte Posts: Instagram Graph API / Embed erfordert Business-Setup. Platzhalter-Galerie unten. -->
+            Galerie: Platzhalter – später durch API oder Embed ersetzen.
+          </p>
+          <div class="ig-grid" id="instagramFeed" aria-label="Instagram Galerie Platzhalter"></div>
+          <div class="ig-actions">
+            <a
+              class="btn btn-primary"
+              href="https://www.instagram.com/newpoint_rorschach/"
+              target="_blank"
+              rel="noopener noreferrer"
+              id="instagramProfileLink"
+            >
+              Folge uns auf Instagram
+            </a>
+          </div>
+          <div class="hashtag-wall" aria-label="Hashtags">
+            <span>#NewpointRorschach</span>
+            <span>#Schawarma</span>
+            <span>#PizzaRorschach</span>
+            <span>#StreetfoodCH</span>
+            <span>#RorschachFood</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Spezial-Features -->
+      <section class="section features-section" id="features">
+        <div class="container">
+          <header class="section-head">
+            <span class="section-tag">Extras</span>
+            <h2>Highlights</h2>
+          </header>
+          <div class="features-grid">
+            <!-- Rorschach Quiz -->
+            <article class="feature-card quiz-card">
+              <h3>Rorschach Quiz</h3>
+              <p>Welches Gericht passt zu dir? Drei kurze Fragen.</p>
+              <div id="quizRoot">
+                <div id="quizStep"></div>
+                <div class="quiz-actions">
+                  <button type="button" class="btn btn-outline" id="quizNext">Weiter</button>
+                  <button type="button" class="btn btn-ghost" id="quizReset">Neu starten</button>
+                </div>
+              </div>
+              <div class="quiz-result" id="quizResult" hidden></div>
+            </article>
+            <!-- Tagesangebot -->
+            <article class="feature-card">
+              <h3>Tagesangebot</h3>
+              <div class="deal-slider" id="dealSlider" aria-live="polite">
+                <!-- JS -->
+              </div>
+            </article>
+            <!-- Happy Hour -->
+            <article class="feature-card">
+              <h3>Happy Hour</h3>
+              <p class="muted">20% auf ausgewählte Getränke · 16:00–18:00</p>
+              <div class="countdown" id="happyHourCountdown"></div>
+            </article>
+            <!-- Lieferservice Tracker (simuliert) -->
+            <article class="feature-card tracker-card">
+              <h3>Lieferung live</h3>
+              <p class="muted">Demo-Status deiner Bestellung</p>
+              <ol class="tracker-steps" id="trackerSteps">
+                <li data-step="0">Küche</li>
+                <li data-step="1">Zubereitung</li>
+                <li data-step="2">Unterwegs</li>
+                <li data-step="3">Vor der Tür</li>
+              </ol>
+              <button type="button" class="btn btn-outline btn-sm" id="startTrackerDemo">
+                Demo starten
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Kontakt & Footer -->
+      <section class="section contact-section" id="kontakt">
+        <div class="container">
+          <header class="section-head">
+            <span class="section-tag">Kontakt</span>
+            <h2>Besuche uns</h2>
+          </header>
+          <div class="contact-grid">
+            <div class="contact-block reveal">
+              <h3>Adresse</h3>
+              <p>
+                Musterstrasse 12, 9400 Rorschach SG<br />
+                <a href="tel:+41711234567">+41 71 123 45 67</a><br />
+                <a href="mailto:hello@newpoint-rorschach.ch">hello@newpoint-rorschach.ch</a>
+              </p>
+            </div>
+            <div class="map-wrap reveal">
+              <iframe
+                title="Standort NEWPOINT Rorschach"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2707.5!2d9.49!3d47.48!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479b09c0%3A0x0!2zNDfCsDI4JzQ4LjAiTiA5wrAyOScyNC4wIkU!5e0!3m2!1sde!2sch!4v1700000000000!5m2!1sde!2sch"
+                width="100%"
+                height="280"
+                style="border: 0"
+                allowfullscreen=""
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-mark">NP</span>
+          <span>NEWPOINT · Rorschach</span>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/newpoint_rorschach/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://wa.me/41711234567" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+        <div class="footer-legal">
+          <a href="#impressum" id="openImpressum">Impressum</a>
+          <a href="#datenschutz" id="openDatenschutz">Datenschutz</a>
+        </div>
+        <p class="footer-copy">&copy; <span id="year"></span> NEWPOINT Schawarma Pizzeria Rorschach</p>
+      </div>
+    </footer>
+
+    <!-- Rechtstexte (Modal) -->
+    <div class="modal legal-modal" id="legalModal" role="dialog" aria-modal="true" hidden aria-labelledby="legalTitle">
+      <div class="modal-backdrop" data-close-legal></div>
+      <div class="modal-box modal-wide">
+        <button type="button" class="icon-btn legal-close" data-close-legal aria-label="Schliessen">×</button>
+        <h2 id="legalTitle">Impressum</h2>
+        <div class="legal-content" id="legalContent"></div>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

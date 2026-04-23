@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NEWPOINT Hintergrund">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d1a" />
+      <stop offset="60%" stop-color="#ffd166" />
+      <stop offset="100%" stop-color="#ff2d55" />
+    </linearGradient>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="rgba(0,0,0,0.18)" />
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#bg)" />
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#dots)" opacity="0.55" />
+</svg>
